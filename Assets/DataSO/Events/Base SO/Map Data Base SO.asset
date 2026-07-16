@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a17a648e4fc481c42897f86e755ec7a7, type: 3}
+  m_Name: Map Data Base SO
+  m_EditorClassIdentifier: 
+  settlementData:
+  - <Name>k__BackingField: 0
+    <ID>k__BackingField: 0
+    <Size>k__BackingField: 0
+    <position>k__BackingField: {x: 0, y: 0, z: 0}
+  - <Name>k__BackingField: "\u56DE\u58F0\u8C37"
+    <ID>k__BackingField: 1
+    <Size>k__BackingField: 1
+    <position>k__BackingField: {x: 30, y: 0, z: -90}
+  - <Name>k__BackingField: "\u98CE\u88AD\u6D41\u5730"
+    <ID>k__BackingField: 2
+    <Size>k__BackingField: 3
+    <position>k__BackingField: {x: 150, y: 0, z: -20}
+  - <Name>k__BackingField: "\u8D64\u72FC\u5751"
+    <ID>k__BackingField: 3
+    <Size>k__BackingField: 2
+    <position>k__BackingField: {x: -100, y: 0, z: -80}
+  - <Name>k__BackingField: "\u4F4E\u6CBC\u8DEF"
+    <ID>k__BackingField: 4
+    <Size>k__BackingField: 1
+    <position>k__BackingField: {x: 10, y: 0, z: 40}
+  - <Name>k__BackingField: "\u9ED1\u6C34\u8352\u539F"
+    <ID>k__BackingField: 5
+    <Size>k__BackingField: 2
+    <position>k__BackingField: {x: 160, y: 0, z: 80}
+  - <Name>k__BackingField: "\u5DE8\u4EBA\u65AD\u5D16"
+    <ID>k__BackingField: 6
+    <Size>k__BackingField: 3
+    <position>k__BackingField: {x: 0, y: 0, z: -210}
+  connectionData:
+  - bothEnds: {x: 1, y: 2}
+    distance: 20
+  - bothEnds: {x: 1, y: 3}
+    distance: 20
+  - bothEnds: {x: 2, y: 4}
+    distance: 25
+  - bothEnds: {x: 3, y: 4}
+    distance: 30
+  - bothEnds: {x: 4, y: 5}
+    distance: 30
+  - bothEnds: {x: 1, y: 6}
+    distance: 35

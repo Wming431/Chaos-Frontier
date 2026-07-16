@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8fa5ae1d5f8868948b177b2762d669fd, type: 3}
+  m_Name: Elite Data Base SO
+  m_EditorClassIdentifier: 
+  eliteData:
+  - <Name>k__BackingField: 
+    <ID>k__BackingField: 0
+    <Prefab>k__BackingField: {fileID: 0}
+    <Icon>k__BackingField: {fileID: 0}
+    <MaxHealth>k__BackingField: 0
+    <MaxArmor>k__BackingField: 0
+    <MaxDimatter>k__BackingField: 0
+    <MaxStamina>k__BackingField: 0
+  - <Name>k__BackingField: "\u7389\u8861"
+    <ID>k__BackingField: 1
+    <Prefab>k__BackingField: {fileID: 1675379352987831668, guid: 2563c084740cb874a9461837512e01fb, type: 3}
+    <Icon>k__BackingField: {fileID: 5586625990262651835, guid: ff0a0a5e4f9d617438ba3304a4dc6542, type: 3}
+    <MaxHealth>k__BackingField: 300
+    <MaxArmor>k__BackingField: 30
+    <MaxDimatter>k__BackingField: 120
+    <MaxStamina>k__BackingField: 50
